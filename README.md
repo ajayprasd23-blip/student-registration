@@ -1,16 +1,90 @@
-# React + Vite
+# Student Registration Form
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and interactive Student Registration Form built using **React.js, JavaScript, and CSS**.
 
-Currently, two official plugins are available:
+This mini project allows users to enter student details and dynamically display the submitted information on the screen.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- Student Name – Text Input
+- Email – Email Input
+- Age – Number Input
+- Course – Dropdown Selection (MERN, Python, Java)
+- Gender – Radio Button Selection (Male, Female)
+- Form Submission with validation
+- Dynamic Student Details Card
+- Controlled Form Inputs using React State
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Technologies Used
 
-## Expanding the ESLint configuration
+- React.js
+- JavaScript (ES6)
+- HTML5
+- CSS3
+- Vite
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## React Concepts Practiced
+
+- useState Hook
+- Controlled Components
+- value and onChange
+- Form Submit Handling
+- e.preventDefault()
+- Dynamic Rendering using Conditional Rendering
+
+## Installation and Setup
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/ajayprasd23-blip/student-registration.git
+   ```
+
+2. Navigate to the project folder:
+
+   ```bash
+   cd student-registration
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL displayed in the terminal.
+
+## Project Structure
+
+```text
+student-registration/
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── README.md
+```
+
+## GitHub Repository
+
+[Student Registration Form](https://github.com/ajayprasd23-blip/student-registration)
+
+## Author
+
+**Ajay Prasad S.**
+
+GitHub: [ajayprasd23-blip](https://github.com/ajayprasd23-blip)
+
+---
+
+**Mini Project – Student Registration Form**
